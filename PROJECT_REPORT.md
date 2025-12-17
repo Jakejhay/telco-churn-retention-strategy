@@ -178,6 +178,3 @@ This project demonstrates how churn analysis can be elevated from descriptive re
 
 Rather than asking *“who might churn?”*, this project answers a more valuable question:
 **“Who should we save, and what is the impact of doing so?”**
-
-
-**“Who should we save, and what is the impact of doing so?
